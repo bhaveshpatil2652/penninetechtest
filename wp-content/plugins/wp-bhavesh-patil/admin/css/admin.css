@@ -1,0 +1,138 @@
+/**
+ * WP Bhavesh Patil - Admin Styles
+ *
+ * @package WP_Bhavesh_Patil
+ */
+
+.wbp-wrap {
+	max-width: 1200px;
+}
+
+.wbp-wrap .required {
+	color: #d63638;
+}
+
+/* Add Coupon form */
+.wbp-add-coupon .form-table th {
+	width: 200px;
+}
+
+.wbp-image-upload {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wbp-image-preview {
+	width: 150px;
+	min-height: 100px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	overflow: hidden;
+	background: #f0f0f1;
+}
+
+.wbp-image-preview img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.wbp-image-actions {
+	margin: 0;
+}
+
+.wbp-image-actions .button + .button {
+	margin-left: 8px;
+}
+
+.wbp-availability-group {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wbp-checkbox-label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.wbp-checkbox-label input[type="checkbox"] {
+	margin: 0;
+}
+
+/* Coupons list - WordPress posts/pages style */
+.wbp-wrap .wp-list-table {
+	margin-top: 20px;
+}
+
+.wbp-coupon-thumb {
+	display: block;
+	max-width: 60px;
+	height: auto;
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+}
+
+.wbp-no-image {
+	display: inline-block;
+	width: 60px;
+	height: 60px;
+	line-height: 60px;
+	text-align: center;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+	color: #787c82;
+	font-size: 24px;
+}
+
+.column-wbp-image {
+	vertical-align: middle;
+}
+
+/* Row actions - show on hover like WordPress posts list */
+.column-wbp-title .row-actions {
+	visibility: hidden;
+}
+
+.wp-list-table tr:hover .column-wbp-title .row-actions {
+	visibility: visible;
+}
+
+.column-wbp-title .row-actions span {
+	display: inline;
+}
+
+.column-wbp-title .row-actions .edit a,
+.column-wbp-title .row-actions .trash a {
+	display: inline;
+}
+
+.wbp-delete-link {
+	color: #b32d2e;
+}
+
+.wbp-delete-link:hover {
+	color: #d63638;
+}
+
+/* Notices */
+.wbp-form .wbp-notice {
+	margin: 15px 0;
+	padding: 10px 12px;
+	border-left: 4px solid;
+}
+
+.wbp-form .wbp-notice-success {
+	background: #d4edda;
+	border-color: #28a745;
+	color: #155724;
+}
+
+.wbp-form .wbp-notice-error {
+	background: #f8d7da;
+	border-color: #dc3545;
+	color: #721c24;
+}
